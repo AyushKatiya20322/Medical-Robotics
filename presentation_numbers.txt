@@ -1,0 +1,79 @@
+FINAL DYNAMIC-ANATOMY PROJECT NUMBERS
+======================================================================
+
+FINAL HELD-OUT DATASET
+100 paired trials x 5 controllers x 2 anatomy conditions = 1000 runs
+
+All conditions achieved 100% task success.
+
+STATIC ANATOMY (A=0.00)
+----------------------------------------------------------------------
+Uniform Fine: 0/100 violations
+Goal-Aware: 0/100 violations
+Risk-Aware: 0/100 violations
+Risk + HOLD: 0/100 violations
+Risk + HOLD + EVADE: 0/100 violations
+
+DYNAMIC ANATOMY (A=0.04)
+----------------------------------------------------------------------
+Uniform Fine
+  Violations: 44/100 (44.0%)
+  95% CI: [34.7%, 53.8%]
+  Mean cycles: 19.250
+  Mean movement steps: 19.250
+  Mean clearance: 0.07357
+  Mean HOLD cycles: 0.000
+  Mean EVADE steps: 0.000
+  Mean path length: 0.40668
+
+Goal-Aware
+  Violations: 33/100 (33.0%)
+  95% CI: [24.6%, 42.7%]
+  Mean cycles: 12.460
+  Mean movement steps: 12.460
+  Mean clearance: 0.08026
+  Mean HOLD cycles: 0.000
+  Mean EVADE steps: 0.000
+  Mean path length: 0.40682
+
+Risk-Aware
+  Violations: 35/100 (35.0%)
+  95% CI: [26.4%, 44.7%]
+  Mean cycles: 15.090
+  Mean movement steps: 15.090
+  Mean clearance: 0.07992
+  Mean HOLD cycles: 0.000
+  Mean EVADE steps: 0.000
+  Mean path length: 0.40683
+
+Risk + HOLD
+  Violations: 8/100 (8.0%)
+  95% CI: [4.1%, 15.0%]
+  Mean cycles: 16.690
+  Mean movement steps: 14.990
+  Mean clearance: 0.08444
+  Mean HOLD cycles: 1.700
+  Mean EVADE steps: 0.000
+  Mean path length: 0.40683
+
+Risk + HOLD + EVADE
+  Violations: 0/100 (0.0%)
+  95% CI: [0.0%, 3.7%]
+  Mean cycles: 16.450
+  Mean movement steps: 15.100
+  Mean clearance: 0.08547
+  Mean HOLD cycles: 1.350
+  Mean EVADE steps: 0.100
+  Mean path length: 0.40861
+
+
+KEY ABLATIONS
+----------------------------------------------------------------------
+Risk -> HOLD: 35/100 -> 8/100 violations
+HOLD -> EVADE: 8/100 -> 0/100 violations
+Observed violation-count reduction Risk -> HOLD: 77.1%
+
+IMPORTANT INTERPRETATION
+----------------------------------------------------------------------
+Zero observed violations for EVADE does NOT imply zero true risk.
+Report as: 'No danger-zone violations were observed across 100 held-out dynamic trials.'

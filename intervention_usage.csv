@@ -1,0 +1,3 @@
+controller,trials,trials_using_hold,trials_using_evade,mean_hold_steps,max_hold_steps,mean_evade_steps,max_evade_steps,mean_mode_switches
+hold,100,35,0,1.7,9,0.0,0,2.48
+evade,100,34,8,1.35,7,0.1,2,2.6

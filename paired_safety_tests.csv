@@ -1,0 +1,8 @@
+controller_a,controller_b,violations_a,violations_b,a_only_violation,b_only_violation,both_violate,neither_violate,discordant_pairs,exact_mcnemar_p
+uniform,goal,44,33,25,14,19,42,39,0.10812902140605732
+uniform,risk,44,35,16,7,28,49,23,0.0931396484375
+risk,hold,35,8,27,0,8,65,27,1.4901161193847656e-08
+hold,evade,8,0,8,0,0,92,8,0.0078125
+risk,evade,35,0,35,0,0,65,35,5.820766091346741e-11
+uniform,evade,44,0,44,0,0,56,44,1.1368683772161603e-13
+goal,evade,33,0,33,0,0,67,33,2.3283064365386963e-10

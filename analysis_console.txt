@@ -1,0 +1,553 @@
+
+
+========================================================================
+ FINAL DYNAMIC-ANATOMY ANALYSIS
+========================================================================
+Rows loaded: 1000
+Controllers: ['evade', 'goal', 'hold', 'risk', 'uniform']
+Amplitudes: [0.0, 0.04]
+
+
+========================================================================
+ DATASET INTEGRITY
+========================================================================
+Expected rows: 1000
+Actual rows:   1000
+Duplicate rows: 0
+
+Rows per condition:
+amplitude  controller
+0.00       evade         100
+           goal          100
+           hold          100
+           risk          100
+           uniform       100
+0.04       evade         100
+           goal          100
+           hold          100
+           risk          100
+           uniform       100
+dtype: int64
+
+Integrity check: PASS
+
+
+========================================================================
+ DESCRIPTIVE STATISTICS
+========================================================================
+
+
+ANATOMY CONDITION: Static (A=0.00)
+------------------------------------------------------------------------
+
+Uniform Fine
+  Success:          100/100 (100.0%)
+  Violations:       0/100 (0.0%)
+  Violation 95% CI: [0.0%, 3.7%]
+  Total cycles:     19.250
+  Movement steps:   19.250
+  HOLD cycles:      0.000
+  EVADE steps:      0.000
+  Min clearance:    0.08006
+  Final error:      0.01431
+  Path length:      0.40668
+
+Goal-Aware
+  Success:          100/100 (100.0%)
+  Violations:       0/100 (0.0%)
+  Violation 95% CI: [0.0%, 3.7%]
+  Total cycles:     12.460
+  Movement steps:   12.460
+  HOLD cycles:      0.000
+  EVADE steps:      0.000
+  Min clearance:    0.08015
+  Final error:      0.01417
+  Path length:      0.40682
+
+Risk-Aware
+  Success:          100/100 (100.0%)
+  Violations:       0/100 (0.0%)
+  Violation 95% CI: [0.0%, 3.7%]
+  Total cycles:     16.570
+  Movement steps:   16.570
+  HOLD cycles:      0.000
+  EVADE steps:      0.000
+  Min clearance:    0.08011
+  Final error:      0.01416
+  Path length:      0.40683
+
+Risk + HOLD
+  Success:          100/100 (100.0%)
+  Violations:       0/100 (0.0%)
+  Violation 95% CI: [0.0%, 3.7%]
+  Total cycles:     16.570
+  Movement steps:   16.570
+  HOLD cycles:      0.000
+  EVADE steps:      0.000
+  Min clearance:    0.08011
+  Final error:      0.01416
+  Path length:      0.40683
+
+Risk + HOLD + EVADE
+  Success:          100/100 (100.0%)
+  Violations:       0/100 (0.0%)
+  Violation 95% CI: [0.0%, 3.7%]
+  Total cycles:     16.570
+  Movement steps:   16.570
+  HOLD cycles:      0.000
+  EVADE steps:      0.000
+  Min clearance:    0.08011
+  Final error:      0.01416
+  Path length:      0.40683
+
+
+ANATOMY CONDITION: Dynamic (A=0.04)
+------------------------------------------------------------------------
+
+Uniform Fine
+  Success:          100/100 (100.0%)
+  Violations:       44/100 (44.0%)
+  Violation 95% CI: [34.7%, 53.8%]
+  Total cycles:     19.250
+  Movement steps:   19.250
+  HOLD cycles:      0.000
+  EVADE steps:      0.000
+  Min clearance:    0.07357
+  Final error:      0.01431
+  Path length:      0.40668
+
+Goal-Aware
+  Success:          100/100 (100.0%)
+  Violations:       33/100 (33.0%)
+  Violation 95% CI: [24.6%, 42.7%]
+  Total cycles:     12.460
+  Movement steps:   12.460
+  HOLD cycles:      0.000
+  EVADE steps:      0.000
+  Min clearance:    0.08026
+  Final error:      0.01417
+  Path length:      0.40682
+
+Risk-Aware
+  Success:          100/100 (100.0%)
+  Violations:       35/100 (35.0%)
+  Violation 95% CI: [26.4%, 44.7%]
+  Total cycles:     15.090
+  Movement steps:   15.090
+  HOLD cycles:      0.000
+  EVADE steps:      0.000
+  Min clearance:    0.07992
+  Final error:      0.01415
+  Path length:      0.40683
+
+Risk + HOLD
+  Success:          100/100 (100.0%)
+  Violations:       8/100 (8.0%)
+  Violation 95% CI: [4.1%, 15.0%]
+  Total cycles:     16.690
+  Movement steps:   14.990
+  HOLD cycles:      1.700
+  EVADE steps:      0.000
+  Min clearance:    0.08444
+  Final error:      0.01416
+  Path length:      0.40683
+
+Risk + HOLD + EVADE
+  Success:          100/100 (100.0%)
+  Violations:       0/100 (0.0%)
+  Violation 95% CI: [0.0%, 3.7%]
+  Total cycles:     16.450
+  Movement steps:   15.100
+  HOLD cycles:      1.350
+  EVADE steps:      0.100
+  Min clearance:    0.08547
+  Final error:      0.01437
+  Path length:      0.40861
+
+
+========================================================================
+ DYNAMIC-ANATOMY SAFETY COMPARISONS
+========================================================================
+
+
+Uniform Fine vs Goal-Aware
+  Violations: 44 vs 33
+  A-only violations: 25
+  B-only violations: 14
+  Both violate:      19
+  Neither violate:   42
+  Exact McNemar p:   0.108129
+
+
+Uniform Fine vs Risk-Aware
+  Violations: 44 vs 35
+  A-only violations: 16
+  B-only violations: 7
+  Both violate:      28
+  Neither violate:   49
+  Exact McNemar p:   0.0931396
+
+
+Risk-Aware vs Risk + HOLD
+  Violations: 35 vs 8
+  A-only violations: 27
+  B-only violations: 0
+  Both violate:      8
+  Neither violate:   65
+  Exact McNemar p:   1.49012e-08
+
+
+Risk + HOLD vs Risk + HOLD + EVADE
+  Violations: 8 vs 0
+  A-only violations: 8
+  B-only violations: 0
+  Both violate:      0
+  Neither violate:   92
+  Exact McNemar p:   0.0078125
+
+
+Risk-Aware vs Risk + HOLD + EVADE
+  Violations: 35 vs 0
+  A-only violations: 35
+  B-only violations: 0
+  Both violate:      0
+  Neither violate:   65
+  Exact McNemar p:   5.82077e-11
+
+
+Uniform Fine vs Risk + HOLD + EVADE
+  Violations: 44 vs 0
+  A-only violations: 44
+  B-only violations: 0
+  Both violate:      0
+  Neither violate:   56
+  Exact McNemar p:   1.13687e-13
+
+
+Goal-Aware vs Risk + HOLD + EVADE
+  Violations: 33 vs 0
+  A-only violations: 33
+  B-only violations: 0
+  Both violate:      0
+  Neither violate:   67
+  Exact McNemar p:   2.32831e-10
+
+
+========================================================================
+ DYNAMIC-ANATOMY CONTINUOUS PAIRED TESTS
+========================================================================
+
+Uniform Fine vs Goal-Aware | total_cycles
+  Mean A:           19.250000
+  Mean B:           12.460000
+  Mean A-B:         +6.790000
+  Paired t p:       4.908e-79
+  Wilcoxon p:       4.667e-19
+  Cohen dz:         5.9120
+
+Uniform Fine vs Goal-Aware | movement_steps
+  Mean A:           19.250000
+  Mean B:           12.460000
+  Mean A-B:         +6.790000
+  Paired t p:       4.908e-79
+  Wilcoxon p:       4.667e-19
+  Cohen dz:         5.9120
+
+Uniform Fine vs Goal-Aware | minimum_clearance
+  Mean A:           0.073575
+  Mean B:           0.080264
+  Mean A-B:         -0.006690
+  Paired t p:       3.964e-02
+  Wilcoxon p:       2.901e-02
+  Cohen dz:         -0.2085
+
+Uniform Fine vs Goal-Aware | final_error
+  Mean A:           0.014312
+  Mean B:           0.014167
+  Mean A-B:         +0.000145
+  Paired t p:       4.836e-01
+  Wilcoxon p:       2.355e-01
+  Cohen dz:         0.0703
+
+Uniform Fine vs Goal-Aware | path_length
+  Mean A:           0.406675
+  Mean B:           0.406821
+  Mean A-B:         -0.000145
+  Paired t p:       4.819e-01
+  Wilcoxon p:       2.355e-01
+  Cohen dz:         -0.0706
+
+Risk-Aware vs Risk + HOLD | total_cycles
+  Mean A:           15.090000
+  Mean B:           16.690000
+  Mean A-B:         -1.600000
+  Paired t p:       2.371e-08
+  Wilcoxon p:       7.419e-07
+  Cohen dz:         -0.6069
+
+Risk-Aware vs Risk + HOLD | movement_steps
+  Mean A:           15.090000
+  Mean B:           14.990000
+  Mean A-B:         +0.100000
+  Paired t p:       3.416e-03
+  Wilcoxon p:       3.892e-03
+  Cohen dz:         0.3000
+
+Risk-Aware vs Risk + HOLD | minimum_clearance
+  Mean A:           0.079920
+  Mean B:           0.084439
+  Mean A-B:         -0.004519
+  Paired t p:       7.328e-07
+  Wilcoxon p:       5.705e-06
+  Cohen dz:         -0.5290
+
+Risk-Aware vs Risk + HOLD | final_error
+  Mean A:           0.014154
+  Mean B:           0.014156
+  Mean A-B:         -0.000001
+  Paired t p:       6.790e-03
+  Wilcoxon p:       7.690e-02
+  Cohen dz:         -0.2765
+
+Risk-Aware vs Risk + HOLD | path_length
+  Mean A:           0.406834
+  Mean B:           0.406833
+  Mean A-B:         +0.000001
+  Paired t p:       4.544e-02
+  Wilcoxon p:       6.465e-01
+  Cohen dz:         0.2026
+
+Risk + HOLD vs Risk + HOLD + EVADE | total_cycles
+  Mean A:           16.690000
+  Mean B:           16.450000
+  Mean A-B:         +0.240000
+  Paired t p:       2.258e-02
+  Wilcoxon p:       1.121e-02
+  Cohen dz:         0.2317
+
+Risk + HOLD vs Risk + HOLD + EVADE | movement_steps
+  Mean A:           14.990000
+  Mean B:           15.100000
+  Mean A-B:         -0.110000
+  Paired t p:       1.090e-02
+  Wilcoxon p:       8.386e-03
+  Cohen dz:         -0.2595
+
+Risk + HOLD vs Risk + HOLD + EVADE | minimum_clearance
+  Mean A:           0.084439
+  Mean B:           0.085473
+  Mean A-B:         -0.001034
+  Paired t p:       8.504e-03
+  Wilcoxon p:       1.172e-02
+  Cohen dz:         -0.2685
+
+Risk + HOLD vs Risk + HOLD + EVADE | final_error
+  Mean A:           0.014156
+  Mean B:           0.014374
+  Mean A-B:         -0.000218
+  Paired t p:       1.092e-01
+  Wilcoxon p:       9.289e-02
+  Cohen dz:         -0.1617
+
+Risk + HOLD vs Risk + HOLD + EVADE | path_length
+  Mean A:           0.406833
+  Mean B:           0.408608
+  Mean A-B:         -0.001775
+  Paired t p:       9.310e-03
+  Wilcoxon p:       1.172e-02
+  Cohen dz:         -0.2652
+
+Risk-Aware vs Risk + HOLD + EVADE | total_cycles
+  Mean A:           15.090000
+  Mean B:           16.450000
+  Mean A-B:         -1.360000
+  Paired t p:       1.687e-08
+  Wilcoxon p:       7.130e-07
+  Cohen dz:         -0.6144
+
+Risk-Aware vs Risk + HOLD + EVADE | movement_steps
+  Mean A:           15.090000
+  Mean B:           15.100000
+  Mean A-B:         -0.010000
+  Paired t p:       8.285e-01
+  Wilcoxon p:       8.046e-01
+  Cohen dz:         -0.0217
+
+Risk-Aware vs Risk + HOLD + EVADE | minimum_clearance
+  Mean A:           0.079920
+  Mean B:           0.085473
+  Mean A-B:         -0.005553
+  Paired t p:       1.277e-09
+  Wilcoxon p:       2.477e-07
+  Cohen dz:         -0.6701
+
+Risk-Aware vs Risk + HOLD + EVADE | final_error
+  Mean A:           0.014154
+  Mean B:           0.014374
+  Mean A-B:         -0.000220
+  Paired t p:       1.067e-01
+  Wilcoxon p:       1.014e-01
+  Cohen dz:         -0.1628
+
+Risk-Aware vs Risk + HOLD + EVADE | path_length
+  Mean A:           0.406834
+  Mean B:           0.408608
+  Mean A-B:         -0.001774
+  Paired t p:       9.331e-03
+  Wilcoxon p:       8.363e-03
+  Cohen dz:         -0.2652
+
+Uniform Fine vs Risk + HOLD + EVADE | total_cycles
+  Mean A:           19.250000
+  Mean B:           16.450000
+  Mean A-B:         +2.800000
+  Paired t p:       1.762e-11
+  Wilcoxon p:       4.855e-10
+  Cohen dz:         0.7594
+
+Uniform Fine vs Risk + HOLD + EVADE | movement_steps
+  Mean A:           19.250000
+  Mean B:           15.100000
+  Mean A-B:         +4.150000
+  Paired t p:       4.168e-37
+  Wilcoxon p:       2.997e-18
+  Cohen dz:         2.0325
+
+Uniform Fine vs Risk + HOLD + EVADE | minimum_clearance
+  Mean A:           0.073575
+  Mean B:           0.085473
+  Mean A-B:         -0.011898
+  Paired t p:       2.539e-07
+  Wilcoxon p:       1.030e-06
+  Cohen dz:         -0.5536
+
+Uniform Fine vs Risk + HOLD + EVADE | final_error
+  Mean A:           0.014312
+  Mean B:           0.014374
+  Mean A-B:         -0.000062
+  Paired t p:       8.042e-01
+  Wilcoxon p:       1.659e-01
+  Cohen dz:         -0.0249
+
+Uniform Fine vs Risk + HOLD + EVADE | path_length
+  Mean A:           0.406675
+  Mean B:           0.408608
+  Mean A-B:         -0.001933
+  Paired t p:       6.368e-03
+  Wilcoxon p:       5.520e-01
+  Cohen dz:         -0.2788
+
+
+========================================================================
+ STATIC VS DYNAMIC ANATOMY
+========================================================================
+
+
+Uniform Fine
+  Static violations:  0/100
+  Dynamic violations: 44/100
+  Exact McNemar p:    1.137e-13
+
+
+Goal-Aware
+  Static violations:  0/100
+  Dynamic violations: 33/100
+  Exact McNemar p:    2.328e-10
+
+
+Risk-Aware
+  Static violations:  0/100
+  Dynamic violations: 35/100
+  Exact McNemar p:    5.821e-11
+
+
+Risk + HOLD
+  Static violations:  0/100
+  Dynamic violations: 8/100
+  Exact McNemar p:    7.812e-03
+
+
+Risk + HOLD + EVADE
+  Static violations:  0/100
+  Dynamic violations: 0/100
+  Exact McNemar p:    1.000e+00
+
+
+========================================================================
+ HOLD / EVADE INTERVENTION USAGE
+========================================================================
+
+
+Risk + HOLD
+  Trials using HOLD:  35/100
+  Mean HOLD cycles:   1.700
+  Trials using EVADE: 0/100
+  Mean EVADE steps:   0.000
+
+
+Risk + HOLD + EVADE
+  Trials using HOLD:  34/100
+  Mean HOLD cycles:   1.350
+  Trials using EVADE: 8/100
+  Mean EVADE steps:   0.100
+
+
+========================================================================
+ SAFETY TRANSITIONS
+========================================================================
+
+
+Uniform Fine -> Goal-Aware
+  Rescued trials: 25
+  New failures:   14
+  Both fail:      19
+  Both safe:      42
+
+
+Goal-Aware -> Risk-Aware
+  Rescued trials: 7
+  New failures:   9
+  Both fail:      26
+  Both safe:      58
+
+
+Risk-Aware -> Risk + HOLD
+  Rescued trials: 27
+  New failures:   0
+  Both fail:      8
+  Both safe:      65
+
+
+Risk + HOLD -> Risk + HOLD + EVADE
+  Rescued trials: 8
+  New failures:   0
+  Both fail:      0
+  Both safe:      92
+
+
+========================================================================
+ FINAL ANALYSIS COMPLETE
+========================================================================
+Output directory: project/dynamic_analysis
+
+Generated tables:
+  descriptive_statistics.csv
+  dynamic_violation_cases.csv
+  intervention_usage.csv
+  paired_continuous_tests.csv
+  paired_safety_tests.csv
+  safety_transitions.csv
+  static_vs_dynamic_safety.csv
+
+Generated figures:
+  figure1_dynamic_violation_rate.png
+  figure2_safety_efficiency_tradeoff.png
+  figure3_clearance_distribution.png
+  figure4_static_vs_dynamic.png
+  figure5_intervention_usage.png
+  figure6_path_length.png
+  figure7_total_cycles.png
+
+Presentation summary:
+  project/dynamic_analysis/presentation_numbers.txt
+========================================================================

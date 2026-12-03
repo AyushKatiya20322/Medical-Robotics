@@ -1,0 +1,6 @@
+controller,static_violations,dynamic_violations,static_only,dynamic_only,both,neither,exact_mcnemar_p
+uniform,0,44,0,44,0,56,1.1368683772161603e-13
+goal,0,33,0,33,0,67,2.3283064365386963e-10
+risk,0,35,0,35,0,65,5.820766091346741e-11
+hold,0,8,0,8,0,92,0.0078125
+evade,0,0,0,0,0,100,1.0
